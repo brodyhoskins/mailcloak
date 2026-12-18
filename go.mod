@@ -7,7 +7,7 @@ require (
 	github.com/emersion/go-smtp v0.26.0
 	github.com/klauspost/compress v1.20.5
 	github.com/miekg/dns v1.1.74
-	github.com/smallstep/pkcs7 v0.2.3
+	github.com/smallstep/pkcs7 v0.3.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
